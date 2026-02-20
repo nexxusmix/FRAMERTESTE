@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* ─── Souli Brand Tokens ─────────────────────────────────────────────────── */
+@theme inline {
+  /* Colors */
+  --color-souli-purple: #7f4ac5;
+  --color-souli-purple-light: #9b6dd4;
+  --color-souli-orange: #ff943f;
+  --color-souli-dark: #0d0d0d;
+  --color-souli-dark-card: #161616;
+  --color-souli-text: #201f1f;
+  --color-souli-surface: #f6f6f6;
+
+  /* Fonts */
+  --font-sans: "Libre Franklin", system-ui, sans-serif;
+}
+
+/* ─── Base ───────────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d0d0d;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Scrollbar hide utility ─────────────────────────────────────────────── */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ─── Range input accent ─────────────────────────────────────────────────── */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #7f4ac5;
+  border-radius: 50%;
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #7f4ac5;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
