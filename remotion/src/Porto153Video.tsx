@@ -1,3 +1,4 @@
+import React from 'react';
 import {AbsoluteFill, Sequence} from 'remotion';
 import {SceneIntro} from './scenes/SceneIntro';
 import {SceneScale} from './scenes/SceneScale';
@@ -20,8 +21,6 @@ type Props = {
 };
 
 export const Porto153Video: React.FC<Props> = ({horizontal = false}) => {
-  const pad = horizontal ? '80px 120px' : undefined;
-
   return (
     <AbsoluteFill style={{backgroundColor: brand.bg}}>
       {/* 0s–6s: Abertura */}
