@@ -1,0 +1,20 @@
+{
+  "name": "porto153-teaser",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render Porto153-Teaser-Vertical out/porto153-vertical.mp4",
+    "build:horizontal": "remotion render Porto153-Teaser-Horizontal out/porto153-horizontal.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}
